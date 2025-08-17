@@ -1,0 +1,167 @@
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mountain Bean Café</title>
+  <meta name="description" content="Mountain Bean Café – Fresh Colorado coffee for hikers and travelers.">
+  <link rel="stylesheet" href="../css/main.css">
+  <script async src="https://www.googletagmanager.com/gtag/js?id=GA_MEASUREMENT_ID"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'GA_MEASUREMENT_ID');
+  </script>
+</head>
+<body>
+  <header>
+    <h1>Mountain Bean Café</h1>
+    <nav>
+      <ul>
+        <li><a href="index.html" class="btn-primary">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="subscription.html">Subscriptions</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Page-specific content goes here -->
+  </main>
+
+  <footer>
+    <p>&copy; 2025 Mountain Bean Café</p>
+  </footer>
+</body>
+</html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mountain Bean Café – Fresh Colorado Coffee</title>
+  <meta name="description" content="Enjoy fresh roasted coffee in the Colorado mountains. Subscribe today and bring the flavor home.">
+  <link rel="stylesheet" href="../css/main.css">
+</head>
+<body>
+  <header>
+    <h1>Mountain Bean Café</h1>
+    <nav>
+      <ul>
+        <li><a href="index.html" class="btn-primary">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="subscription.html">Subscriptions</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="hero" style="background-image:url('../images/hero-bg.jpg');">
+    <h2>Fuel Your Hike. Relive the Taste.</h2>
+    <p>Colorado’s best mountain roast delivered to your door.</p>
+    <a href="subscription.html" class="btn-primary">Subscribe Now</a>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 Mountain Bean Café</p>
+  </footer>
+</body>
+</html>
+<main>
+  <h2>Our Story</h2>
+  <p>Tourists often loved our coffee but left without a way to keep enjoying it. That was the problem...</p>
+  <p>Our promise: fresh beans shipped to your home so every morning tastes like the Rockies.</p>
+  <img src="../images/staff.jpg" alt="Founder of Mountain Bean Café smiling with a bag of coffee">
+</main>
+<main>
+  <h2>Choose Your Plan</h2>
+  <table>
+    <tr><th>Plan</th><th>Price</th><th>Features</th></tr>
+    <tr><td>Hiker</td><td>$9/mo</td><td>1 bag, monthly delivery</td></tr>
+    <tr><td>Explorer</td><td>$18/mo</td><td>2 bags, choice of roast</td></tr>
+    <tr><td>Summit</td><td>$25/mo</td><td>3 bags, free shipping</td></tr>
+    <tr><td>Trail Family</td><td>$40/mo</td><td>5 bags, exclusive blends</td></tr>
+  </table>
+  <a href="#" class="btn-primary">Subscribe Now</a>
+</main>
+<main>
+  <h2>Photo Gallery</h2>
+  <div class="gallery">
+    <a href="../images/full1.jpg"><img src="../images/thumb1.jpg" alt="Mountain sunrise with coffee"></a>
+    <!-- Repeat 9 thumbnails -->
+  </div>
+</main>
+<main>
+  <h2>Contact Us</h2>
+  <ul>
+    <li>123 Alpine Trail, Estes Park, CO</li>
+    <li>Open Daily: 7am – 6pm</li>
+  </ul>
+
+  <iframe src="https://www.google.com/maps/embed?pb=YOUR_MAP_EMBED_CODE"
+          width="100%" height="300" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+
+  <a href="mailto:info@mountainbean.com" class="btn-primary">Email Us</a>
+</main>
+@font-face {
+  font-family: "CustomFont";
+  src: url("../fonts/yourfont.woff2") format("woff2");
+}
+
+body {
+  font-family: "CustomFont", sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+header, footer {
+  background: #2e2e2e;
+  color: #fff;
+  text-align: center;
+  padding: 1em;
+}
+
+nav ul {
+  list-style: none;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+  gap: 1em;
+}
+
+a { text-decoration: none; color: #fff; }
+.btn-primary {
+  background: #a0522d;
+  color: #fff;
+  padding: 0.5em 1em;
+  border-radius: 4px;
+}
+
+.hero {
+  color: white;
+  text-align: center;
+  padding: 100px 20px;
+  background-size: cover;
+}
+
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+}
+
+/* Media Queries */
+@media (max-width: 768px) {
+  nav ul { flex-direction: column; }
+  table { display: block; overflow-x: auto; }
+}
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://AustinGuerette.github.io/prosite/index.html</loc></url>
+  <url><loc>https://AustinGuerette.github.io/prosite/about.html</loc></url>
+  <url><loc>https://AustinGuerette.github.io/prosite/subscription.html</loc></url>
+  <url><loc>https://AustinGuerette.github.io/prosite/gallery.html</loc></url>
+  <url><loc>https://AustinGuerette.github.io/prosite/contact.html</loc></url>
+</urlset>
